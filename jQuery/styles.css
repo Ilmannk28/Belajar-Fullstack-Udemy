@@ -1,0 +1,22 @@
+body {
+  /* background: red; */
+}
+
+.ask {
+  display: flex;
+  flex-direction: column;
+  width: 50%;
+  text-align: center;
+  justify-self: center;
+  margin-top: 50px;
+  padding: 1rem;
+  border: 1px solid black;
+}
+
+.ask-buttons input {
+  font-size: medium;
+  padding: 1rem;
+  gap: 1rem;
+  margin-top: 1rem;
+  cursor: pointer;
+}
